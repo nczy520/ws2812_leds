@@ -511,9 +511,9 @@
 {"type":"ATTR","ticket":49,"id":"e20"}||{"groupId":0,"parentId":"","layerId":3,"x":null,"y":null,"key":"Designator","value":"U?","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":67.5,"strokeWidth":6,"bold":false,"italic":false,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":20}|
 {"type":"NET","ticket":1086513,"id":"[\"NET\",\"\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|
 {"type":"PRIMITIVE","ticket":1086514,"id":"[\"PRIMITIVE\",\"ALL\",0]"}||{"display":true,"color":null}|
-{"type":"PRIMITIVE","ticket":1086515,"id":"[\"PRIMITIVE\",\"DRC\",0]"}||{"color":"#FFCC00"}|
-{"type":"PRIMITIVE","ticket":1086516,"id":"[\"PRIMITIVE\",\"PROHIBITEDREGION\",0]"}||{"color":"#9966FF"}|
-{"type":"PRIMITIVE","ticket":1086517,"id":"[\"PRIMITIVE\",\"PARTITION\",0]"}||{"color":"#C0C0C0"}|
+{"type":"PRIMITIVE","ticket":1086515,"id":"[\"PRIMITIVE\",\"DRC\",0]"}||{"color":"#FFCC00","display":true}|
+{"type":"PRIMITIVE","ticket":1086516,"id":"[\"PRIMITIVE\",\"PROHIBITEDREGION\",0]"}||{"color":"#9966FF","display":true}|
+{"type":"PRIMITIVE","ticket":1086517,"id":"[\"PRIMITIVE\",\"PARTITION\",0]"}||{"color":"#C0C0C0","display":true}|
 {"type":"PRIMITIVE","ticket":1086518,"id":"[\"PRIMITIVE\",\"ALL\",48]"}||{"display":false,"color":null}|
 {"type":"PRIMITIVE","ticket":1086519,"id":"[\"PRIMITIVE\",\"ALL\",49]"}||{"display":false,"color":null}|
 {"type":"PRIMITIVE","ticket":1086520,"id":"[\"PRIMITIVE\",\"ALL\",50]"}||{"display":false,"color":null}|
@@ -599,9 +599,9 @@
 {"type":"ATTR","ticket":69,"id":"e41"}||{"groupId":0,"parentId":"","layerId":3,"x":null,"y":null,"key":"Designator","value":"U?","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":67.5,"strokeWidth":6,"bold":false,"italic":false,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":41}|
 {"type":"NET","ticket":1048420,"id":"[\"NET\",\"\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|
 {"type":"PRIMITIVE","ticket":1048421,"id":"[\"PRIMITIVE\",\"ALL\",0]"}||{"display":true,"color":null}|
-{"type":"PRIMITIVE","ticket":1048422,"id":"[\"PRIMITIVE\",\"DRC\",0]"}||{"color":"#FFCC00"}|
-{"type":"PRIMITIVE","ticket":1048423,"id":"[\"PRIMITIVE\",\"PROHIBITEDREGION\",0]"}||{"color":"#9966FF"}|
-{"type":"PRIMITIVE","ticket":1048424,"id":"[\"PRIMITIVE\",\"PARTITION\",0]"}||{"color":"#C0C0C0"}|
+{"type":"PRIMITIVE","ticket":1048422,"id":"[\"PRIMITIVE\",\"DRC\",0]"}||{"color":"#FFCC00","display":true}|
+{"type":"PRIMITIVE","ticket":1048423,"id":"[\"PRIMITIVE\",\"PROHIBITEDREGION\",0]"}||{"color":"#9966FF","display":true}|
+{"type":"PRIMITIVE","ticket":1048424,"id":"[\"PRIMITIVE\",\"PARTITION\",0]"}||{"color":"#C0C0C0","display":true}|
 {"type":"PRIMITIVE","ticket":1048425,"id":"[\"PRIMITIVE\",\"ALL\",48]"}||{"display":false,"color":null}|
 {"type":"PRIMITIVE","ticket":1048426,"id":"[\"PRIMITIVE\",\"ALL\",49]"}||{"display":false,"color":null}|
 {"type":"PRIMITIVE","ticket":1048427,"id":"[\"PRIMITIVE\",\"ALL\",50]"}||{"display":false,"color":null}|
@@ -777,9 +777,9 @@
 {"type":"ATTR","ticket":45,"id":"e16"}||{"groupId":0,"parentId":"","layerId":3,"x":null,"y":null,"key":"Designator","value":"U?","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":67.5,"strokeWidth":6,"bold":false,"italic":false,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":16}|
 {"type":"NET","ticket":2629127,"id":"[\"NET\",\"\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|
 {"type":"PRIMITIVE","ticket":2629128,"id":"[\"PRIMITIVE\",\"ALL\",0]"}||{"display":true,"color":null}|
-{"type":"PRIMITIVE","ticket":2629129,"id":"[\"PRIMITIVE\",\"DRC\",0]"}||{"color":"#FFCC00"}|
-{"type":"PRIMITIVE","ticket":2629130,"id":"[\"PRIMITIVE\",\"PROHIBITEDREGION\",0]"}||{"color":"#9966FF"}|
-{"type":"PRIMITIVE","ticket":2629131,"id":"[\"PRIMITIVE\",\"PARTITION\",0]"}||{"color":"#C0C0C0"}|
+{"type":"PRIMITIVE","ticket":2629129,"id":"[\"PRIMITIVE\",\"DRC\",0]"}||{"color":"#FFCC00","display":true}|
+{"type":"PRIMITIVE","ticket":2629130,"id":"[\"PRIMITIVE\",\"PROHIBITEDREGION\",0]"}||{"color":"#9966FF","display":true}|
+{"type":"PRIMITIVE","ticket":2629131,"id":"[\"PRIMITIVE\",\"PARTITION\",0]"}||{"color":"#C0C0C0","display":true}|
 {"type":"PRIMITIVE","ticket":2629132,"id":"[\"PRIMITIVE\",\"ALL\",48]"}||{"display":false,"color":null}|
 {"type":"PRIMITIVE","ticket":2629133,"id":"[\"PRIMITIVE\",\"ALL\",49]"}||{"display":false,"color":null}|
 {"type":"PRIMITIVE","ticket":2629134,"id":"[\"PRIMITIVE\",\"ALL\",50]"}||{"display":false,"color":null}|
@@ -10111,7 +10111,7 @@
 {"type":"LINE","ticket":3596685,"id":"6ac307a3b1210be3"}|||
 {"type":"ATTR","ticket":3596686,"id":"5935eb223692a880"}||{"x":60,"y":370,"rotation":90,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"","keyVisible":false,"valueVisible":true,"key":"NET","fillColor":null,"parentId":"7cb1220af402bccb","zIndex":9,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":3596729,"id":"5a30cd4f07852d2d"}|||
-{"type":"ATTR","ticket":3596730,"id":"27669846912053c6"}||{"parentId":"f10555360f97f867-e6","key":"NO_CONNECT","x":100,"y":490,"value":"yes","zIndex":11,"yAxisDirection":"up"}|
+{"type":"ATTR","ticket":3596730,"id":"27669846912053c6"}||{"parentId":"f10555360f97f867-e6","key":"NO_CONNECT","x":100,"y":490,"value":"yes","zIndex":11,"yAxisDirection":"up","rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"underline":null,"italic":null,"align":null,"keyVisible":false,"valueVisible":true}|
 {"type":"ATTR","ticket":3621164,"id":"76d40bb28eda7bed"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":false,"align":null,"value":"yes","keyVisible":null,"valueVisible":null,"key":"Add into BOM","fillColor":null,"parentId":"18e2268fd868be0d","zIndex":10,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":3621165,"id":"7721ecf941a17307"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":false,"align":null,"value":"yes","keyVisible":null,"valueVisible":null,"key":"Convert to PCB","fillColor":null,"parentId":"18e2268fd868be0d","zIndex":11,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":3621167,"id":"3e68fea3d740db64"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":false,"align":null,"value":"Default","keyVisible":null,"valueVisible":null,"key":"PCB Layer","fillColor":null,"parentId":"18e2268fd868be0d","zIndex":14,"yAxisDirection":"up"}|
@@ -10352,7 +10352,7 @@
 {"type":"ATTR","ticket":3622929,"id":"1a9e88d62e07d5b5"}|||
 {"type":"ATTR","ticket":3622930,"id":"cd14482e98d81bc8"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"[]","keyVisible":null,"valueVisible":null,"key":"Relevance","fillColor":null,"parentId":"693393096e170773","zIndex":2,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":3622932,"id":"6f49e8c851b3c347"}||{"x":270,"y":500,"rotation":0,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":"RIGHT_BOTTOM","value":"WS2812_IN","keyVisible":false,"valueVisible":true,"key":"NET","fillColor":null,"parentId":"693393096e170773","zIndex":3,"yAxisDirection":"up"}|
-{"type":"ATTR","ticket":3639451,"id":"95282e8bbc65a495"}||{"parentId":"a18a7296511094de-e19","key":"NO_CONNECT","x":110,"y":375,"value":"yes","zIndex":23,"yAxisDirection":"up"}|
+{"type":"ATTR","ticket":3639451,"id":"95282e8bbc65a495"}||{"parentId":"a18a7296511094de-e19","key":"NO_CONNECT","x":110,"y":375,"value":"yes","zIndex":23,"yAxisDirection":"up","rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"underline":null,"italic":null,"align":null,"keyVisible":false,"valueVisible":true}|
 {"type":"ATTR","ticket":3725184,"id":"efdba3813ef6560a"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":false,"align":null,"value":"yes","keyVisible":null,"valueVisible":null,"key":"Add into BOM","fillColor":null,"parentId":"6fd31abfeffa1d1b","zIndex":8,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":3725185,"id":"85a04e25a0bc823c"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":false,"align":null,"value":"yes","keyVisible":null,"valueVisible":null,"key":"Convert to PCB","fillColor":null,"parentId":"6fd31abfeffa1d1b","zIndex":9,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":3725186,"id":"5cde830ebbec6636"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":false,"align":null,"value":"Default","keyVisible":null,"valueVisible":null,"key":"PCB Layer","fillColor":null,"parentId":"6fd31abfeffa1d1b","zIndex":12,"yAxisDirection":"up"}|
