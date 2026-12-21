@@ -3,7 +3,7 @@
   "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
   "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
   "created_at": "2026-12-18 20:14:42",
-  "updated_at": "2026-12-18 20:14:42",
+  "updated_at": "2026-12-20 21:47:17",
   "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
   "content": "",
   "archive": false,
@@ -21,8 +21,23 @@
     "boards": {
       "d1077fa9ec0a44f1": {
         "uuid": "d1077fa9ec0a44f1",
-        "title": "Board1",
+        "title": "Board1-1010灯珠",
         "zIndex": 1
+      },
+      "2f4228e4b1cb1adb": {
+        "uuid": "2f4228e4b1cb1adb",
+        "title": "Board2-2020灯珠",
+        "zIndex": 2
+      },
+      "7c1e9a04b6d34f2a": {
+        "uuid": "7c1e9a04b6d34f2a",
+        "title": "Board3-5050灯珠",
+        "zIndex": 3
+      },
+      "2cf8b0198c0cb97a": {
+        "uuid": "2cf8b0198c0cb97a",
+        "title": "圆形灯板-1010灯珠",
+        "zIndex": 4
       }
     },
     "schematics": {
@@ -33,6 +48,30 @@
         "source": "",
         "version": "1797742641661",
         "updateTime": 1797742641661
+      },
+      "6adb20f194196ec5": {
+        "uuid": "6adb20f194196ec5",
+        "name": "Schematic2",
+        "board": "2f4228e4b1cb1adb",
+        "source": "",
+        "version": "1797742641661",
+        "updateTime": 1797742641661
+      },
+      "4b8f2d17e9ac305b": {
+        "uuid": "4b8f2d17e9ac305b",
+        "name": "Schematic3",
+        "board": "7c1e9a04b6d34f2a",
+        "source": "",
+        "version": "1797742641661",
+        "updateTime": 1797742641661
+      },
+      "ac568fc56996a343": {
+        "uuid": "ac568fc56996a343",
+        "name": "Schematic4",
+        "board": "2cf8b0198c0cb97a",
+        "source": "",
+        "version": "1797824731990",
+        "updateTime": 1797824731990
       }
     },
     "sheets": {
@@ -53,6 +92,60 @@
         "source": "",
         "version": "1797742641661",
         "updateTime": 1797742641661
+      },
+      "51516140a9be385e": {
+        "uuid": "51516140a9be385e",
+        "title": "P1",
+        "schematic_uuid": "6adb20f194196ec5",
+        "zIndex": 1,
+        "source": "",
+        "version": "1797670303357",
+        "updateTime": 1797670303357
+      },
+      "ca790603598e9ada": {
+        "uuid": "ca790603598e9ada",
+        "title": "P2",
+        "schematic_uuid": "6adb20f194196ec5",
+        "zIndex": 2,
+        "source": "",
+        "version": "1797742641661",
+        "updateTime": 1797742641661
+      },
+      "a61c4e8397b2f5d0": {
+        "uuid": "a61c4e8397b2f5d0",
+        "title": "P1",
+        "schematic_uuid": "4b8f2d17e9ac305b",
+        "zIndex": 1,
+        "source": "",
+        "version": "1797670303357",
+        "updateTime": 1797670303357
+      },
+      "0e5b7fa2c48d9163": {
+        "uuid": "0e5b7fa2c48d9163",
+        "title": "P2",
+        "schematic_uuid": "4b8f2d17e9ac305b",
+        "zIndex": 2,
+        "source": "",
+        "version": "1797742641661",
+        "updateTime": 1797742641661
+      },
+      "0c2bc311835dc65d": {
+        "uuid": "0c2bc311835dc65d",
+        "title": "P1",
+        "schematic_uuid": "ac568fc56996a343",
+        "zIndex": 1,
+        "source": "",
+        "version": "1797824731990",
+        "updateTime": 1797824731990
+      },
+      "3a7c9e125fb4d068": {
+        "uuid": "3a7c9e125fb4d068",
+        "title": "P2",
+        "schematic_uuid": "ac568fc56996a343",
+        "zIndex": 2,
+        "source": "",
+        "version": "1797824669820",
+        "updateTime": 1797824669820
       }
     },
     "pcbs": {
@@ -62,8 +155,35 @@
         "board": "d1077fa9ec0a44f1",
         "parent_uuid": "",
         "source": "",
-        "version": "1797744813500",
-        "updateTime": 1797744813500
+        "version": "1797765540182",
+        "updateTime": 1797765540182
+      },
+      "9335ad4cb9001562": {
+        "uuid": "9335ad4cb9001562",
+        "title": "PCB2",
+        "board": "2f4228e4b1cb1adb",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1797766386190",
+        "updateTime": 1797766386190
+      },
+      "f29d6b80a15e4c73": {
+        "uuid": "f29d6b80a15e4c73",
+        "title": "PCB3",
+        "board": "7c1e9a04b6d34f2a",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1797766091678",
+        "updateTime": 1797766091678
+      },
+      "c1d80dbbfe4f142d": {
+        "uuid": "c1d80dbbfe4f142d",
+        "title": "PCB4",
+        "board": "2cf8b0198c0cb97a",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1797826084268",
+        "updateTime": 1797826084268
       }
     },
     "panels": {
